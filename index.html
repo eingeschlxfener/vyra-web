@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <script>
+    try { if (localStorage.getItem('vyra-motion') === 'off') document.documentElement.dataset.motion='off'; } catch (e) {}
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090910">
+  <meta name="description" content="VYRA vereint deine Spiele aus Steam, Epic Games und lokalen Ordnern in einem Launcher für Windows. Direkt starten, ohne Installation oder zusätzliches Konto.">
+  <title>VYRA – Dein Spielelauncher für Windows</title>
+  <link rel="icon" type="image/x-icon" href="assets/vyra.ico">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body id="oben">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="windows" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M1 1h10.3v10.3H1zM12.7 1H23v10.3H12.7zM1 12.7h10.3V23H1zM12.7 12.7H23V23H12.7z"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.5 12C-1 6 6 0 12 6.5 18 0 25 6 20.5 12Z"/></symbol>
+    <symbol id="library" viewBox="0 0 24 24"><path d="M3 4v16M7 4v16M12 4v16m4-16 5 16"/></symbol>
+    <symbol id="image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="15" cy="8" r="1.5"/><path d="m3 17 6-7 6 7 3-3 3 3"/></symbol>
+    <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 6h3m5 0h10M3 18h10m5 0h3"/><circle cx="8.5" cy="6" r="2.5"/><circle cx="15.5" cy="18" r="2.5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="archive" viewBox="0 0 24 24"><path d="M3 4h18v5H3zM5 9v11h14V9M10 13h4"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="local" viewBox="0 0 24 24"><path d="M2 7c0-1 .6-2 2-2h5l2 2h9c1.4 0 2 1 2 2v9c0 1-.6 2-2 2H4c-1.4 0-2-1-2-2Z"/><path d="M2 10h20"/></symbol>
+  </svg>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#oben" aria-label="VYRA Startseite"><img src="assets/vyra.svg" width="172" height="42" alt="VYRA"></a>
+      <nav id="navigation" aria-label="Hauptnavigation">
+        <a href="#funktionen">Funktionen</a>
+        <a href="assets/start.jpg" data-preview="start">Vorschau</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="bar-actions">
+        <button id="motion" class="motion" type="button" aria-label="Animationen" aria-pressed="true" title="Animationen ausschalten" hidden>
+          <span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span aria-hidden="true" class="motion-label">Animationen</span><span class="switch" aria-hidden="true"></span>
+        </button>
+        <a class="button small glass" href="#download"><svg class="icon" aria-hidden="true"><use href="#windows"/></svg>Download</a>
+        <button class="toggle" type="button" aria-label="Menü öffnen" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="inhalt">
+    <section class="hero" aria-labelledby="headline">
+      <div class="sky" aria-hidden="true"><canvas id="aurora"></canvas></div>
+      <div class="wrap intro">
+        <div class="copy">
+          <div class="eyebrow">Game Launcher für Windows</div>
+          <h1 id="headline">Deine Spiele.<br><span>Ein Launcher.</span></h1>
+          <p>Starte deine Spiele aus Steam, Epic Games und deiner lokalen Sammlung direkt aus VYRA.</p>
+          <div class="actions">
+            <a class="button violet" href="download/Vyra-1.1.exe" download><svg class="icon" aria-hidden="true"><use href="#windows"/></svg>Für Windows laden</a>
+            <a class="button glass" data-preview="start" href="assets/start.jpg"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg>Vorschau</a>
+          </div>
+          <div class="meta"><span>Version 1.1</span><span>175 KB</span><span>Ohne Installation</span></div>
+        </div>
+        <div class="stage">
+          <a class="product" href="assets/start.jpg" data-preview="start" aria-label="Startseite von VYRA vergrößern">
+            <img src="assets/start.jpg" width="1584" height="1061" fetchpriority="high" alt="VYRA mit einer Beispielbibliothek und dem Rennspiel Midnight Rush im Startbanner">
+            <span class="demo-covers" aria-hidden="true"></span>
+            <span class="magnify"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <div class="sources" aria-label="Unterstützte Quellen">
+      <div class="wrap platforms">
+        <div class="steam"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="currentColor"/><g stroke="#0c0c14" fill="none" stroke-width="2.4"><circle cx="23.6" cy="12.6" r="6.3"/><circle cx="23.6" cy="12.6" r="3.6" fill="#0c0c14" stroke="none"/><circle cx="12" cy="23.8" r="4.4"/><path d="M0 18.5 12 24" stroke-width="5"/><path d="m10.5 19.6 6.9-8.6 6.3 7.9-7.9 6.7Z" stroke="none" fill="#0c0c14"/></g></svg><b>STEAM</b></div>
+        <div class="epic"><svg viewBox="0 0 44 48" aria-hidden="true"><path fill="currentColor" d="M3 4Q3 1 6 1H38Q41 1 41 4V38L22 47 3 38Z"/><g fill="#0c0c14" text-anchor="middle" font-family="Arial,sans-serif" font-weight="1000"><text x="22" y="23" textLength="32" lengthAdjust="spacingAndGlyphs" font-size="21">EPIC</text><text x="22" y="34" textLength="32" lengthAdjust="spacingAndGlyphs" font-size="11">GAMES</text></g></svg><span>Epic Games</span></div>
+        <div class="roblox"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M7 0 32 7 25 32 0 25ZM13.6 11.6 20.4 13.6 18.4 20.4 11.6 18.4Z"/></svg><b>ROBLOX</b></div>
+        <div class="local"><svg class="icon" aria-hidden="true"><use href="#local"/></svg><span>Lokale Spiele</span></div>
+      </div>
+    </div>
+    <section class="wrap features" id="funktionen">
+      <div class="section-title"><div class="eyebrow">Funktionen</div>
+        <h2>Deine Bibliothek, <span>dein Stil.</span></h2>
+      </div>
+      <div class="feature-layout">
+        <div class="shots">
+          <a href="assets/bibliothek.jpg" class="screen" data-preview="bibliothek" aria-label="Ausgewählte Beispielansicht vergrößern">
+            <img id="shot" width="1584" height="1061" src="assets/bibliothek.jpg" loading="lazy" alt="Die Bibliothek in der Listenansicht">
+            <span class="magnify"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+          </a>
+        </div>
+        <div class="select-feature">
+          <details data-shot="bibliothek" name="feature" open>
+            <summary><svg class="icon" aria-hidden="true"><use href="#library"/></svg>Spiele automatisch finden</summary>
+            <p>VYRA durchsucht Steam und Epic Games beim Start. Weitere Spiele ziehst du als EXE oder Verknüpfung ins Fenster. Mit <kbd>Strg</kbd> + <kbd>K</kbd> suchst du in der ganzen Sammlung.</p>
+          </details>
+          <details data-shot="favoriten" name="feature">
+            <summary><svg class="icon" aria-hidden="true"><use href="#heart"/></svg>Lieblingsspiele griffbereit</summary>
+            <p>Ein Klick aufs Herz speichert ein Spiel in deinen Favoriten. Dein aktuelles Spiel kannst du im großen Startbanner anheften.</p>
+          </details>
+          <details data-shot="anpassen" name="feature">
+            <summary><svg class="icon" aria-hidden="true"><use href="#image"/></svg>Eigene Cover und Banner</summary>
+            <p>Wähle ein Cover, ein Banner und einen Anzeigenamen für jedes Spiel. Die Änderungen bleiben in VYRA. Deine Spieldateien bleiben unverändert.</p>
+          </details>
+          <details data-shot="einstellungen" name="feature">
+            <summary><svg class="icon" aria-hidden="true"><use href="#sliders"/></svg>Farben und Animationen</summary>
+            <p>Wähle aus fünf Akzentfarben. Beim Überfahren hebt sich das Cover an und der Spielen-Button gleitet ins Bild. Du kannst die Animationen jederzeit ausschalten.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="faq wrap" id="faq">
+      <div><div class="eyebrow">FAQ</div><h2>Häufige Fragen</h2></div>
+      <div class="questions">
+        <details><summary>Wie starte ich VYRA?</summary><p>Lade die EXE herunter und öffne sie per Doppelklick. Für die ZIP-Version entpackst du zuerst das Archiv. VYRA läuft unter Windows mit .NET Framework 4.8 und braucht keinen Installer.</p></details>
+        <details><summary>Brauche ich Steam oder Epic Games weiterhin?</summary><p>Ja, für Spiele dieser Plattformen übergibt VYRA den Start an den jeweiligen Client. Spiele, die du als EXE hinzufügst, öffnest du direkt. Für Roblox sucht VYRA nach der Player-Verknüpfung.</p></details>
+        <details><summary>Was passiert, wenn ein Spiel fehlt?</summary><p>Drücke <kbd>F5</kbd> für eine neue Suche. Alternativ wählst du „Spiel hinzufügen“ oder ziehst die EXE, eine Windows-Verknüpfung oder einen Steam-Spiellink in den Launcher.</p></details>
+        <details><summary>Kann ich VYRA offline nutzen?</summary><p>Ja, VYRA liest deine Bibliothek lokal und braucht kein eigenes Konto. Einzelne Spiele oder Plattformen können für den Start eine Internetverbindung verlangen.</p></details>
+        <details><summary>Wo speichert VYRA meine Einstellungen?</summary><p>Favoriten, eigene Bilder und Einstellungen liegen unter <code>%LOCALAPPDATA%\VyraLauncher</code> auf deinem PC. Wenn du VYRA aktualisierst, bleibt dieses Profil erhalten.</p></details>
+        <details><summary>Ist die EXE digital signiert?</summary><p>Version 1.1 ist nicht digital signiert. Windows kann beim Öffnen einen unbekannten Herausgeber melden. Im Downloadbereich findest du den SHA-256-Prüfwert der EXE.</p></details>
+      </div>
+    </section>
+    <section class="download" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <img src="assets/vyra.svg" width="172" height="42" alt="VYRA" loading="lazy">
+        <h2 id="download-title">Bereit zum Spielen?</h2>
+        <p>Version 1.1 für Windows. Du kannst die EXE direkt starten.</p>
+        <div class="actions"><a class="button violet" href="download/Vyra-1.1.exe" download><svg class="icon" aria-hidden="true"><use href="#windows"/></svg>Für Windows laden</a><a class="button glass" href="download/Vyra-1.1.zip" download><svg class="icon" aria-hidden="true"><use href="#archive"/></svg>Als ZIP laden</a></div>
+        <details class="checksum"><summary>SHA-256 der EXE anzeigen</summary><code>a77010b6cf26506c97aa501475290ee3143311bd793f63e3c9c43e7691225bd9</code></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#oben" aria-label="Zurück zum Seitenanfang"><img src="assets/vyra.svg" width="172" height="42" alt="VYRA"></a>
+    <p>Unabhängiger Spielelauncher für Windows</p>
+    <a href="#oben">Nach oben</a>
+  </footer>
+  <dialog id="gallery" aria-labelledby="preview-title">
+    <div class="dialog-top">
+      <h2 id="preview-title">VYRA <span>· Beispielbibliothek</span></h2>
+      <button id="close-dialog" type="button" aria-label="Vorschau schließen" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div class="viewer"><img id="large" src="assets/start.jpg" alt="VYRA Startseite mit Beispielspielen" width="1584" height="1061"></div>
+    <div class="picker" role="group" aria-label="Beispielansicht auswählen">
+      <button data-view="start">Start</button><button data-view="bibliothek">Bibliothek</button><button data-view="favoriten">Favoriten</button><button data-view="anpassen">Anpassen</button><button data-view="einstellungen">Einstellungen</button>
+    </div>
+  </dialog>
+</body>
+</html>
